@@ -1,4 +1,3 @@
-# OSS快照迁移
 ## 自建ES迁移至阿里云ES
 ### 自建ES安装elasticsearch-repository-oss插件
 * 下载 https://github.com/zhichen/elasticsearch-repository-oss
