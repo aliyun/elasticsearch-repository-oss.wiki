@@ -1,8 +1,8 @@
+# OSS快照迁移
 ## 自建ES迁移至阿里云ES
 ### 自建ES安装elasticsearch-repository-oss插件
-* 下载 https://github.com/zhichen/elasticsearch-repository-oss
-* 修改elasticsearch-repository-oss-release/plugin-descriptor.properties中的elasticsearch.version,改为自己es集群的版本
-* 将elasticsearch-repository-oss-release文件夹复制到es的plugins目录下
+* 安装插件 ./bin/elasticsearch-plugin install https://github.com/zhichen/elasticsearch-repository-oss/releases/download/v5.5.3/elasticsearch-repository-oss-5.5.3.zip
+* 非5.5.3需要修改plguins/plugin-descriptor.properties中的elasticsearch.version,改为自己es集群的版本
 * 重启es
 
 ### 购买OSS实例并创建和阿里云ECS相同region的bucket
