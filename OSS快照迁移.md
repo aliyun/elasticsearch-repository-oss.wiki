@@ -1,7 +1,8 @@
 # OSS快照迁移
 ## 自建ES迁移至阿里云ES
 ### 自建ES安装elasticsearch-repository-oss插件
-* 安装插件 ./bin/elasticsearch-plugin install https://github.com/zhichen/elasticsearch-repository-oss/releases/download/v5.5.3/elasticsearch-repository-oss-5.5.3.zip
+* 安装插件 download pre-build package from here: https://github.com/zhichen/elasticsearch-repository-oss/releases/download/v5.5.3/elasticsearch-repository-oss-5.5.3.zip      
+ unzip plugin to folder your-es-root/plugins/
 * 非5.5.3需要修改plguins/plugin-descriptor.properties中的elasticsearch.version,改为自己es集群的版本
 * 重启es
 
@@ -77,7 +78,6 @@ POST /_snapshot/my_backup/snapshot_1/_restore
 * <3> 然后把它们重命名成替代的模式。
 
 这个会恢复 `index_1` 到你及群里，但是重命名成了 `restored_index_1` 。
-
 
 
 
