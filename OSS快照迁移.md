@@ -3,7 +3,7 @@
 ### 自建ES安装elasticsearch-repository-oss插件
 * 安装插件 download pre-build package from here: https://github.com/zhichen/elasticsearch-repository-oss/releases/download/v5.5.3/elasticsearch-repository-oss-5.5.3.zip      
  unzip plugin to folder your-es-root/plugins/
-* 非5.5.3需要修改plguins/plugin-descriptor.properties中的elasticsearch.version,改为自己es集群的版本
+* 非5.5.3需要修改plguins/plugin-descriptor.properties中的elasticsearch.version和version,改为自己es集群的版本
 * 重启es
 
 ### 购买OSS实例并创建和阿里云ECS相同region的bucket
