@@ -21,7 +21,7 @@ PUT _snapshot/my_backup
     }
 }
 ```
-* 8.x版本开源es代码有调整，settings的参数需要增加`oss.client.`的前缀
+* 8.x版本开源elasticsearch的server代码有调整，settings的参数需要增加`oss.client.`的前缀
 ```
 PUT _snapshot/my_backup 
 {
