@@ -7,6 +7,7 @@
 
 
 ## 创建仓库
+* 7.x及以下的版本使用下面的命令创建仓库
 ```
 PUT _snapshot/my_backup 
 {
@@ -17,6 +18,20 @@ PUT _snapshot/my_backup
         "secret_access_key": "xxxxxx", 
         "bucket": "xxxxxx", <2>
         "compress": true
+    }
+}
+```
+* 8.x版本es代码有调整，settings的参数需要增加`oss.client.`的前缀
+```
+PUT _snapshot/my_backup 
+{
+    "type": "oss",
+    "settings": {
+        "oss.client.endpoint": "http://oss-cn-hangzhou-internal.aliyuncs.com", <1>
+        "oss.client.access_key_id": "xxxx", 
+        "oss.client.secret_access_key": "xxxxxx", 
+        "oss.client.bucket": "xxxxxx", <2>
+        "oss.client.compress": true
     }
 }
 ```
