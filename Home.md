@@ -398,8 +398,6 @@ DELETE /restored_index_3
 
 如果 `restored_index_3` 正在恢复中，这个删除命令会停止恢复，同时删除所有已经恢复到集群里的数据。
 
-
-
-
-
+## 快照兼容性
+详细的快照兼容性请参考官方文档：[Snapshot compatibility](https://www.elastic.co/guide/en/elasticsearch/reference/current/snapshot-restore.html)
 
